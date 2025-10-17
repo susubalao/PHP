@@ -1,0 +1,13 @@
+// Botão "voltar ao topo"
+const topo = document.getElementById('topo');
+window.addEventListener('scroll', () => {
+  topo.style.display = window.scrollY > 300 ? 'block' : 'none';
+});
+topo.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// Menu responsivo
+const btnMenu = document.getElementById('btn-menu');
+const menu = document.getElementById('menu');
+btnMenu.addEventListener('click', () => menu.classList.toggle('show'));
